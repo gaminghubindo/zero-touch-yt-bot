@@ -1,0 +1,199 @@
+{
+  "id": "ep05-pesan-masa-lalu",
+  "title": "HP Ini Bisa Chat ke Masa Lalu, Tapi Harganya... #Shorts",
+  "description": "Satu pesan ke dirimu 5 tahun lalu bisa mengubah nasibmu hari ini. Tapi setiap pesan menghapus satu kenangan manismu selamanya.\n\nKalau punya HP ini, pesan apa yang mau kamu kirim? Like dan tulis di komentar ya!\n\n#CeritaSedih #CeritaAnimasi #PlotTwist #AnimasiIndonesia #Shorts",
+  "tags": [
+    "Shorts",
+    "CeritaSedih",
+    "CeritaAnimasi",
+    "PlotTwist",
+    "AnimasiIndonesia",
+    "PS1"
+  ],
+  "voiceCast": "brian",
+  "bgm": "sfx/bgm-sad.wav",
+  "bgmVolume": 0.065,
+  "highlights": {
+    "chat": { "highlight": "cyan", "icon": "clock" },
+    "lalu": { "highlight": "cyan", "icon": "clock" },
+    "memori": { "highlight": "red", "icon": "heart" },
+    "terhapus": { "highlight": "red", "icon": "alert" },
+    "kaya": { "highlight": "yellow", "icon": "coin" },
+    "ibu": { "highlight": "cyan", "icon": "heart" },
+    "lupa": { "highlight": "red", "icon": "skull" },
+    "peluk": { "highlight": "yellow", "icon": "heart" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "HP tua ini bisa kirim chat ke dirimu lima tahun lalu. Tapi setiap satu pesan, menghapus satu kenangan manismu selamanya.",
+      "emotion": "dramatic",
+      "pauseAfterMs": 100,
+      "environment": "bedroom",
+      "lighting": "night",
+      "particles": "dust",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "motion": "dolly_in", "panX": 0.12 },
+      "hudBadge": { "label": "SISA MEMORI", "value": "100%", "accentColor": "#38BDF8" },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 500, "volume": 0.45 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "adult",
+          "x": -0.25,
+          "z": 0.35,
+          "shirtColor": "#0ea5e9",
+          "pantsColor": "#1e293b",
+          "expression": "shock",
+          "action": "reach_out"
+        }
+      ],
+      "props": [
+        { "id": "phone", "type": "phone", "x": 0.75, "y": 0.6, "z": 0.55, "spin": true },
+        { "id": "bookshelf", "type": "bookshelf", "x": -1.5, "y": 0, "z": -1.8 },
+        { "id": "bed", "type": "bed", "x": 1.6, "y": 0, "z": -1.6 }
+      ]
+    },
+    {
+      "id": "send-rich",
+      "narration": "Pesan pertama, aku suruh diriku investasi dan pindah kerja. Sekejap kamarku langsung berubah penuh kemewahan!",
+      "emotion": "excited",
+      "pauseAfterMs": 90,
+      "environment": "bedroom",
+      "lighting": "amber",
+      "particles": "sparkles",
+      "camera": { "preset": "wide", "motion": "dolly_out", "panX": -0.18 },
+      "hudBadge": { "label": "SALDO", "value": "Rp 9 Miliar", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/coin.wav", "offsetMs": 1700, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "adult",
+          "x": 0,
+          "z": 0.4,
+          "shirtColor": "#0ea5e9",
+          "pantsColor": "#1e293b",
+          "glasses": true,
+          "expression": "wide_grin",
+          "action": "jump"
+        }
+      ],
+      "props": [
+        { "id": "pile", "type": "coin_pile", "x": -1.3, "y": 0, "z": 0.5 },
+        { "id": "couch", "type": "couch", "x": 1.4, "y": 0, "z": -1.6 }
+      ]
+    },
+    {
+      "id": "lost-memory",
+      "narration": "Aku kirim sepuluh pesan lagi sampai kaya raya. Tapi saat lihat foto tua di meja, aku runtuh... kenapa aku lupa wajah ibuku sendiri?",
+      "emotion": "sad",
+      "pauseAfterMs": 120,
+      "environment": "bedroom",
+      "lighting": "sad_blue",
+      "particles": "rain",
+      "flashAtStart": true,
+      "camera": { "preset": "close_face", "motion": "crash_zoom", "panX": 0.06 },
+      "hudBadge": { "label": "SISA MEMORI", "value": "5%", "accentColor": "#FF453A" },
+      "sfx": [{ "file": "sfx/vanish.wav", "offsetMs": 2200, "volume": 0.55 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "adult",
+          "x": 0,
+          "z": 0.3,
+          "shirtColor": "#0ea5e9",
+          "pantsColor": "#1e293b",
+          "expression": "cry",
+          "action": "heartbreak"
+        }
+      ],
+      "props": [
+        { "id": "lamp", "type": "lamp", "x": -1.2, "y": 0, "z": -0.8 }
+      ]
+    },
+    {
+      "id": "mom-voice",
+      "narration": "Nak, jangan lupa pulang makan malam ya... Ibu masakin kesukaanmu.",
+      "voiceCast": "lily",
+      "emotion": "sad",
+      "pauseAfterMs": 110,
+      "environment": "kitchen",
+      "lighting": "amber",
+      "particles": "dust",
+      "camera": { "preset": "medium", "motion": "dolly_in", "zoomOffset": -0.15 },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 300, "volume": 0.4 }],
+      "characters": [
+        {
+          "id": "mom",
+          "variant": "elderly",
+          "x": 0,
+          "z": -0.4,
+          "shirtColor": "#f472b6",
+          "pantsColor": "#334155",
+          "hairColor": "#e2e8f0",
+          "expression": "smile",
+          "action": "reach_out"
+        }
+      ],
+      "props": [
+        { "id": "lamp", "type": "lamp", "x": 1.4, "y": 0, "z": -1.1 },
+        { "id": "bench", "type": "bench", "x": -1.3, "y": 0, "z": -0.9 }
+      ]
+    },
+    {
+      "id": "final-message",
+      "narration": "Aku menukar cinta seorang ibu demi angka di layar. Dengan satu sisa pesan terakhir, tanganku gemetar mengetik: peluk Ibu lebih lama hari ini.",
+      "voiceCast": "brian",
+      "emotion": "cry",
+      "pauseAfterMs": 150,
+      "environment": "rooftop",
+      "lighting": "sad_blue",
+      "particles": "rain",
+      "flashAtStart": true,
+      "camera": { "preset": "low_angle", "motion": "orbit", "panX": 0.1 },
+      "hudBadge": { "label": "PESAN TERAKHIR", "value": "TERKIRIM", "accentColor": "#38BDF8" },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 3100, "volume": 0.55 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "adult",
+          "x": 0,
+          "z": 0.35,
+          "shirtColor": "#0ea5e9",
+          "pantsColor": "#1e293b",
+          "expression": "cry",
+          "action": "cry_heaving"
+        }
+      ],
+      "props": [
+        { "id": "phone", "type": "phone", "x": 0.75, "y": 0.3, "z": 0.6 }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "Kalau kamu dikasih kesempatan satu chat ke masa lalu, apa yang ingin kamu sampaikan? Tulis di komentar ya.",
+      "emotion": "sad",
+      "pauseAfterMs": 180,
+      "environment": "street",
+      "lighting": "sad_blue",
+      "particles": "sparkles",
+      "camera": { "preset": "medium", "motion": "dolly_out", "panX": 0.08 },
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "adult",
+          "x": 0,
+          "z": 0.25,
+          "shirtColor": "#0ea5e9",
+          "pantsColor": "#1e293b",
+          "expression": "sad",
+          "action": "kneel"
+        }
+      ],
+      "props": [
+        { "id": "phone", "type": "phone", "x": -1.1, "y": 0.6, "z": 0.4, "spin": true },
+        { "id": "hourglass", "type": "hourglass", "x": 1.1, "y": 0, "z": 0.3, "spin": true }
+      ]
+    }
+  ]
+}

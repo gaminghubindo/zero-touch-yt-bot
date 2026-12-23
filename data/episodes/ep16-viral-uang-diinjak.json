@@ -1,0 +1,189 @@
+{
+  "id": "ep16-viral-uang-diinjak",
+  "composition": "StickmanBoxyShort",
+  "seriesBadge": "KARMA UANG 2.000",
+  "title": "Uang 2.000 Kakek Diinjak Bos Kaya, 5 Menit Kemudian Dia Sujud Nangis! #Shorts",
+  "description": "Uang Rp 2.000 terakhir milik kakek pedagang diinjak bos sombong di depan umum. Siapa sangka pria berjas merah yang turun dari mobil membawa kabar yang langsung mengubah segalanya!\n\nMenurutmu, syarat apa yang sebaiknya kakek berikan? Like & tulis pendapatmu di komentar!\n\n#StickmanIndonesia #AnimasiIndonesia #KarmaInstan #CeritaSeru #PlotTwist #Shorts",
+  "tags": [
+    "Shorts",
+    "StickmanIndonesia",
+    "AnimasiIndonesia",
+    "KarmaInstan",
+    "PlotTwist",
+    "CeritaSedih",
+    "CeritaViral"
+  ],
+  "voiceCast": "chris",
+  "bgm": "sfx/bgm-sad.wav",
+  "bgmVolume": 0.055,
+  "highlights": {
+    "dua": { "highlight": "yellow", "icon": "coin" },
+    "ribu": { "highlight": "yellow", "icon": "coin" },
+    "diinjak": { "highlight": "red", "icon": "fire" },
+    "sujud": { "highlight": "red", "icon": "alert" },
+    "nangis": { "highlight": "cyan", "icon": "heart" },
+    "pecat": { "highlight": "red", "icon": "fire" },
+    "maafkan": { "highlight": "cyan", "icon": "heart" },
+    "syarat": { "highlight": "yellow", "icon": "question" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "Uang dua ribu kakek ini diinjak bos kaya… lima menit kemudian, dia sujud nangis!",
+      "voiceCast": "chris",
+      "emotion": "excited",
+      "pauseAfterMs": 60,
+      "environment": "street",
+      "lighting": "neon_red",
+      "particles": "embers",
+      "flashAtStart": true,
+      "camera": { "preset": "wide", "motion": "crash_zoom", "shake": 0.025, "targetX": 0.08, "targetY": 0.08 },
+      "hudBadge": { "label": "SISA UANG KAKEK", "value": "Rp 2.000", "accentColor": "#F87171" },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 120, "volume": 0.45 }],
+      "characters": [
+        { "id": "mbah", "variant": "elderly", "x": -0.82, "z": 0.65, "shirtColor": "#a855f7", "pantsColor": "#22c55e", "expression": "cry", "action": "panic_shake", "scale": 1.02 },
+        { "id": "dargo", "variant": "adult", "x": 0.35, "z": 0.9, "shirtColor": "#92400e", "pantsColor": "#0f766e", "glasses": true, "expression": "angry", "action": "scream_rage", "scale": 1.15 }
+      ],
+      "props": [
+        { "id": "bill", "type": "coin", "x": 0.25, "y": 0, "z": 1.08, "rotY": -0.25, "scale": 1.15, "label": "2000" }
+      ]
+    },
+    {
+      "id": "mbah-plead",
+      "narration": "Cuma itu uang beli beras hari ini, Nak…",
+      "voiceCast": "brian",
+      "speaker": "MBAH JONI",
+      "speakerColor": "#86EFAC",
+      "emotion": "cry",
+      "pauseAfterMs": 70,
+      "environment": "street",
+      "lighting": "sad_blue",
+      "particles": "dust",
+      "camera": { "preset": "close_face", "motion": "dolly_in", "targetX": -0.2, "targetY": 0.1 },
+      "characters": [
+        { "id": "mbah", "variant": "elderly", "x": -0.45, "z": 0.85, "shirtColor": "#a855f7", "pantsColor": "#22c55e", "expression": "cry", "action": "idle", "scale": 1.12 }
+      ],
+      "props": [
+        { "id": "bill", "type": "coin", "x": 0.32, "y": 0, "z": 1.08, "rotY": 0.18, "scale": 1.1, "label": "2000" }
+      ]
+    },
+    {
+      "id": "dargo-insult",
+      "narration": "Dasar miskin! Jangan jualan di depan tanah calon bos!",
+      "voiceCast": "harry",
+      "speaker": "BANG DARGO",
+      "speakerColor": "#F87171",
+      "emotion": "angry",
+      "pauseAfterMs": 60,
+      "environment": "street",
+      "lighting": "neon_red",
+      "particles": "embers",
+      "flashAtStart": true,
+      "camera": { "preset": "low_angle", "motion": "crash_zoom", "shake": 0.03, "targetX": 0.18, "targetY": 0.08 },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 140, "volume": 0.42 }],
+      "characters": [
+        { "id": "dargo", "variant": "adult", "x": 0.32, "z": 0.92, "shirtColor": "#92400e", "pantsColor": "#0f766e", "glasses": true, "expression": "smug", "action": "point", "scale": 1.18 },
+        { "id": "mbah", "variant": "elderly", "x": -0.95, "z": 0.65, "shirtColor": "#a855f7", "pantsColor": "#22c55e", "expression": "sad", "action": "idle", "scale": 0.94 }
+      ],
+      "props": []
+    },
+    {
+      "id": "bimo-step",
+      "narration": "Om jahat! Kakek nggak pernah ganggu Om!",
+      "voiceCast": "jessica",
+      "speaker": "BIMO",
+      "speakerColor": "#7DD3FC",
+      "emotion": "angry",
+      "pauseAfterMs": 70,
+      "environment": "street",
+      "lighting": "day",
+      "particles": "dust",
+      "camera": { "preset": "medium", "motion": "orbit", "targetX": -0.22, "targetY": 0.1 },
+      "sfx": [{ "file": "sfx/whoosh.wav", "offsetMs": 80, "volume": 0.3 }],
+      "characters": [
+        { "id": "bimo", "variant": "toddler", "x": -0.35, "z": 1.0, "shirtColor": "#38bdf8", "pantsColor": "#1e293b", "hatColor": "#facc15", "expression": "angry", "action": "rage_shake", "scale": 1.12 },
+        { "id": "ciki", "variant": "cat", "x": -1.02, "z": 1.15, "shirtColor": "#f97316", "pantsColor": "#fef3c7", "expression": "angry", "action": "idle", "scale": 1.0 },
+        { "id": "dargo", "variant": "adult", "x": 0.85, "z": 0.72, "shirtColor": "#92400e", "pantsColor": "#0f766e", "glasses": true, "expression": "shock", "action": "idle", "scale": 1.08 }
+      ],
+      "props": []
+    },
+    {
+      "id": "stranger-arrives",
+      "narration": "Tiba-tiba… pria berjas merah berhenti dan buka map emas!",
+      "voiceCast": "charlie",
+      "emotion": "dramatic",
+      "pauseAfterMs": 60,
+      "environment": "street",
+      "lighting": "amber",
+      "particles": "sparkles",
+      "flashAtStart": true,
+      "camera": { "preset": "wide", "motion": "crash_zoom", "targetX": 0.25, "targetY": 0.08 },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 200, "volume": 0.42 }],
+      "characters": [
+        { "id": "dargo", "variant": "adult", "x": -0.78, "z": 0.82, "shirtColor": "#92400e", "pantsColor": "#0f766e", "glasses": true, "expression": "shock", "action": "idle", "scale": 1.05 },
+        { "id": "stranger", "variant": "teen", "x": 0.55, "z": 0.85, "shirtColor": "#dc2626", "pantsColor": "#18181b", "hatColor": "#991b1b", "expression": "smug", "action": "idle", "scale": 1.12 }
+      ],
+      "props": []
+    },
+    {
+      "id": "twist-reveal",
+      "narration": "Lahan ini milik kakek itu… dan kamu resmi saya pecat!",
+      "voiceCast": "george",
+      "speaker": "PRIA JAS MERAH",
+      "speakerColor": "#FDE047",
+      "emotion": "dramatic",
+      "pauseAfterMs": 90,
+      "environment": "street",
+      "lighting": "amber",
+      "particles": "sparkles",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "motion": "dolly_in", "targetX": 0.2, "targetY": 0.08 },
+      "hudBadge": { "label": "STATUS BOS", "value": "DIPECAT!", "accentColor": "#FDE047" },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 550, "volume": 0.45 }],
+      "characters": [
+        { "id": "mbah", "variant": "elderly", "x": -0.88, "z": 0.65, "shirtColor": "#a855f7", "pantsColor": "#22c55e", "expression": "smile", "action": "idle", "scale": 1.0 },
+        { "id": "stranger", "variant": "teen", "x": 0.45, "z": 0.88, "shirtColor": "#dc2626", "pantsColor": "#18181b", "hatColor": "#991b1b", "expression": "angry", "action": "point", "scale": 1.14 }
+      ],
+      "props": []
+    },
+    {
+      "id": "dargo-kneel",
+      "narration": "Pak, ampun… jangan pecat saya! Saya sujud minta maaf!",
+      "voiceCast": "callum",
+      "speaker": "BANG DARGO",
+      "speakerColor": "#F87171",
+      "emotion": "cry",
+      "pauseAfterMs": 80,
+      "environment": "street",
+      "lighting": "sad_blue",
+      "particles": "dust",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "motion": "crash_zoom", "targetX": 0.1, "targetY": 0.06 },
+      "sfx": [{ "file": "sfx/vanish.wav", "offsetMs": 120, "volume": 0.35 }],
+      "characters": [
+        { "id": "mbah", "variant": "elderly", "x": -0.8, "z": 0.68, "shirtColor": "#a855f7", "pantsColor": "#22c55e", "expression": "neutral", "action": "idle", "scale": 1.02 },
+        { "id": "dargo", "variant": "adult", "x": 0.32, "z": 0.96, "shirtColor": "#92400e", "pantsColor": "#0f766e", "glasses": true, "expression": "cry", "action": "kneel", "scale": 1.14 },
+        { "id": "ciki", "variant": "cat", "x": 1.1, "z": 1.08, "shirtColor": "#f97316", "pantsColor": "#fef3c7", "expression": "smile", "action": "pet_sit", "scale": 1.0 }
+      ],
+      "props": []
+    },
+    {
+      "id": "loop-end",
+      "narration": "Tapi kakek memberi satu syarat gila… tepat saat mengingat bagaimana…",
+      "voiceCast": "chris",
+      "emotion": "dramatic",
+      "pauseAfterMs": 80,
+      "environment": "street",
+      "lighting": "dusk",
+      "particles": "sparkles",
+      "camera": { "preset": "wide", "motion": "dolly_out", "targetX": 0, "targetY": 0.08 },
+      "characters": [
+        { "id": "mbah", "variant": "elderly", "x": -0.45, "z": 0.78, "shirtColor": "#a855f7", "pantsColor": "#22c55e", "expression": "smug", "action": "idle", "scale": 1.08 },
+        { "id": "bimo", "variant": "toddler", "x": 0.48, "z": 0.9, "shirtColor": "#38bdf8", "pantsColor": "#1e293b", "hatColor": "#facc15", "expression": "wide_grin", "action": "jump", "scale": 1.0 }
+      ],
+      "props": [
+        { "id": "bill", "type": "coin", "x": 0.02, "y": 0, "z": 1.08, "rotY": -0.1, "scale": 1.2, "label": "2000" }
+      ]
+    }
+  ]
+}

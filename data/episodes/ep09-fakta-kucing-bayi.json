@@ -1,0 +1,260 @@
+{
+  "id": "ep09-fakta-kucing-bayi",
+  "title": "Kisah Nyata Kucing Liar Selamatkan Bayi di Badai Salju -10°C #Shorts",
+  "description": "Kisah nyata mengharukan di Rusia tahun 2015: seekor kucing jalanan bernama Masha memeluk bayi terlantar semalaman agar tak membeku, lalu berteriak memanggil pertolongan!\n\nBantu sebarkan kebaikan dengan like & komentar ya.\n\n#KisahNyata #Kucing #Masha #FaktaMenarik #CeritaHaru #Shorts",
+  "tags": [
+    "Shorts",
+    "KisahNyata",
+    "Kucing",
+    "FaktaUnik",
+    "CeritaHaru",
+    "AnimasiIndonesia",
+    "PS1"
+  ],
+  "voiceCast": "jessica",
+  "bgm": "sfx/bgm-sad.wav",
+  "bgmVolume": 0.06,
+  "highlights": {
+    "kucing": { "highlight": "yellow", "icon": "heart" },
+    "bayi": { "highlight": "cyan", "icon": "heart" },
+    "membeku": { "highlight": "cyan", "icon": "alert" },
+    "hangat": { "highlight": "yellow", "icon": "fire" },
+    "teriak": { "highlight": "red", "icon": "fire" },
+    "selamat": { "highlight": "green", "icon": "heart" },
+    "ajaib": { "highlight": "yellow", "icon": "eye" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "Suhu malam itu minus sepuluh derajat... tapi kucing liar ini menyelamatkan nyawa seorang bayi manusia yang dibuang di kardus!",
+      "emotion": "dramatic",
+      "pauseAfterMs": 90,
+      "environment": "village",
+      "lighting": "sad_blue",
+      "particles": "snow",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "motion": "crash_zoom", "panX": 0.1 },
+      "hudBadge": { "label": "SUHU MALAM", "value": "-10°C", "accentColor": "#38BDF8" },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 400, "volume": 0.35 }],
+      "characters": [
+        {
+          "id": "masha",
+          "variant": "cat",
+          "x": -0.5,
+          "z": 0.55,
+          "rotY": 0.4,
+          "shirtColor": "#ea580c",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#ec4899",
+          "expression": "shock",
+          "action": "sneak",
+          "scale": 1.15
+        },
+        {
+          "id": "baby",
+          "variant": "toddler",
+          "x": 0.55,
+          "z": 0.4,
+          "rotY": -0.25,
+          "shirtColor": "#38bdf8",
+          "pantsColor": "#e0f2fe",
+          "expression": "cry",
+          "action": "cry_heaving"
+        }
+      ],
+      "props": [
+        { "id": "lamp", "type": "street_lamp", "x": -1.7, "y": 0, "z": -1.0 },
+        { "id": "tree", "type": "tree", "x": 2.3, "y": 0, "z": -1.8, "color": "#e2e8f0" }
+      ]
+    },
+    {
+      "id": "heard-cry",
+      "narration": "Namanya Masha. Saat mendengar tangisan lemah balita di tengah salju, kucing kurus ini tidak lari menjauh.",
+      "voiceCast": "lily",
+      "emotion": "sad",
+      "pauseAfterMs": 90,
+      "environment": "village",
+      "lighting": "night",
+      "particles": "snow",
+      "camera": { "preset": "close_face", "motion": "dolly_in", "targetY": 0.85, "panX": 0.05 },
+      "characters": [
+        {
+          "id": "masha",
+          "variant": "cat",
+          "x": 0,
+          "z": 0.6,
+          "shirtColor": "#ea580c",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#ec4899",
+          "expression": "sad",
+          "action": "reach_out",
+          "scale": 1.2
+        }
+      ],
+      "props": [
+        { "id": "chest", "type": "chest", "x": 1.25, "y": 0, "z": -0.3 }
+      ]
+    },
+    {
+      "id": "keep-warm",
+      "narration": "Ia masuk menghangatkan tubuh kecil si bayi dengan bulunya sendiri... berjam-jam melawan dingin demi menjaga detak jantung mungil itu.",
+      "voiceCast": "lily",
+      "emotion": "sad",
+      "pauseAfterMs": 100,
+      "environment": "village",
+      "lighting": "amber",
+      "particles": "snow",
+      "camera": { "preset": "medium", "motion": "orbit", "panX": 0.25 },
+      "hudBadge": { "label": "SEMALAMAN", "value": "MENJAGA", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 1000, "volume": 0.35 }],
+      "characters": [
+        {
+          "id": "masha",
+          "variant": "cat",
+          "x": -0.25,
+          "z": 0.55,
+          "rotY": 0.5,
+          "shirtColor": "#ea580c",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#ec4899",
+          "expression": "smile",
+          "action": "pet_sit",
+          "scale": 1.15
+        },
+        {
+          "id": "baby",
+          "variant": "toddler",
+          "x": 0.4,
+          "z": 0.45,
+          "rotY": -0.4,
+          "shirtColor": "#38bdf8",
+          "pantsColor": "#e0f2fe",
+          "expression": "neutral",
+          "action": "kneel"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "call-help",
+      "narration": "Pagi harinya, Masha mengeong keras sekuat tenaga! Seorang warga penasaran menghampiri dan syok berat menemukan bayi masih bernapas hangat!",
+      "voiceCast": "jessica",
+      "emotion": "excited",
+      "pauseAfterMs": 100,
+      "environment": "village",
+      "lighting": "day",
+      "particles": "snow",
+      "flashAtStart": true,
+      "camera": { "preset": "wide", "motion": "dolly_in", "panX": -0.15 },
+      "hudBadge": { "label": "DITEMUKAN!", "value": "SELAMAT", "accentColor": "#4ade80" },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 1400, "volume": 0.45 }],
+      "characters": [
+        {
+          "id": "neighbor",
+          "variant": "adult",
+          "x": 0.72,
+          "z": 0.15,
+          "rotY": -0.45,
+          "shirtColor": "#9333ea",
+          "pantsColor": "#1e293b",
+          "expression": "shock",
+          "action": "reach_out"
+        },
+        {
+          "id": "masha",
+          "variant": "cat",
+          "x": -0.1,
+          "z": 0.65,
+          "rotY": 0.3,
+          "shirtColor": "#ea580c",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#ec4899",
+          "expression": "angry",
+          "action": "scream_rage",
+          "overheadText": "TOLONG!",
+          "overheadColor": "#FFE600"
+        },
+        {
+          "id": "baby",
+          "variant": "toddler",
+          "x": -0.75,
+          "z": 0.35,
+          "shirtColor": "#38bdf8",
+          "pantsColor": "#e0f2fe",
+          "expression": "smile",
+          "action": "wave"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "hero-reward",
+      "narration": "Dokter bilang telat satu jam saja, nyawa si bayi tak tertolong. Satu desa langsung mengangkat Masha jadi pahlawan sejati!",
+      "voiceCast": "brian",
+      "emotion": "happy",
+      "pauseAfterMs": 120,
+      "environment": "street",
+      "lighting": "day",
+      "particles": "sparkles",
+      "camera": { "preset": "medium", "motion": "dolly_out", "panX": 0.1 },
+      "sfx": [{ "file": "sfx/coin.wav", "offsetMs": 800, "volume": 0.4 }],
+      "characters": [
+        {
+          "id": "masha",
+          "variant": "cat",
+          "x": 0,
+          "z": 0.6,
+          "shirtColor": "#ea580c",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#ec4899",
+          "expression": "wide_grin",
+          "action": "jump",
+          "scale": 1.2,
+          "overheadText": "PAHLAWAN",
+          "overheadColor": "#4ade80"
+        }
+      ],
+      "props": [
+        { "id": "bench", "type": "bench", "x": 1.65, "y": 0, "z": -0.9 }
+      ]
+    },
+    {
+      "id": "closing",
+      "narration": "Hewan pun punya hati yang jauh lebih besar dari yang kita kira. Tekan like kalau kisah nyata ini bikin hatimu hangat.",
+      "voiceCast": "lily",
+      "emotion": "happy",
+      "pauseAfterMs": 160,
+      "environment": "village",
+      "lighting": "amber",
+      "particles": "sparkles",
+      "camera": { "preset": "close_face", "motion": "dolly_in", "targetY": 0.95, "panX": 0.04 },
+      "characters": [
+        {
+          "id": "masha",
+          "variant": "cat",
+          "x": -0.25,
+          "z": 0.55,
+          "rotY": 0.2,
+          "shirtColor": "#ea580c",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#ec4899",
+          "expression": "smile",
+          "action": "pet_sit",
+          "scale": 1.15
+        },
+        {
+          "id": "baby",
+          "variant": "toddler",
+          "x": 0.45,
+          "z": 0.45,
+          "rotY": -0.2,
+          "shirtColor": "#38bdf8",
+          "pantsColor": "#e0f2fe",
+          "expression": "wide_grin",
+          "action": "wave"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "ep07-sewa-mimpi",
+  "title": "Sewa Jam Tidur Dibayar 2 Juta Per Jam, Tapi... #Shorts",
+  "description": "Aplikasi ini bayar Rp 2 juta per jam kalau kamu mau menyewakan waktu tidurmu! Tapi kenapa paginya bajumu penuh lumpur hutan?\n\nKamu berani install aplikasi ini? Like & komen kalau berani!\n\n#CeritaMisteri #CeritaAnimasi #PlotTwist #AnimasiIndonesia #Shorts",
+  "tags": [
+    "Shorts",
+    "CeritaMisteri",
+    "CeritaAnimasi",
+    "PlotTwist",
+    "AnimasiIndonesia",
+    "PS1"
+  ],
+  "voiceCast": "george",
+  "bgm": "sfx/bgm-tension.wav",
+  "bgmVolume": 0.065,
+  "highlights": {
+    "tidur": { "highlight": "cyan", "icon": "clock" },
+    "dua": { "highlight": "yellow", "icon": "coin" },
+    "juta": { "highlight": "yellow", "icon": "coin" },
+    "lumpur": { "highlight": "red", "icon": "alert" },
+    "rekaman": { "highlight": "red", "icon": "eye" },
+    "tubuhmu": { "highlight": "red", "icon": "skull" },
+    "terima": { "highlight": "red", "icon": "alert" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "Aplikasi ini bayar dua juta per jam kalau kamu mau sewakan waktu tidurmu. Tapi paginya, kenapa sepatuku penuh lumpur hutan?",
+      "emotion": "dramatic",
+      "pauseAfterMs": 100,
+      "environment": "bedroom",
+      "lighting": "night",
+      "particles": "dust",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "motion": "dolly_in", "panX": 0.14 },
+      "hudBadge": { "label": "TARIF TIDUR", "value": "Rp 2 JT/JAM", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/tick.wav", "offsetMs": 600, "volume": 0.45 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "adult",
+          "x": 0,
+          "z": 0.35,
+          "shirtColor": "#4f46e5",
+          "pantsColor": "#1e293b",
+          "expression": "shock",
+          "action": "blink_fast"
+        }
+      ],
+      "props": [
+        { "id": "bed", "type": "bed", "x": -1.5, "y": 0, "z": -1.6 },
+        { "id": "phone", "type": "phone", "x": 0.9, "y": 0.5, "z": 0.5, "spin": true }
+      ]
+    },
+    {
+      "id": "easy-money",
+      "narration": "Awalnya enak banget! Tidur delapan jam, bangun-bangun saldo langsung masuk enam belas juta bersih.",
+      "emotion": "happy",
+      "pauseAfterMs": 90,
+      "environment": "bedroom",
+      "lighting": "day",
+      "particles": "sparkles",
+      "camera": { "preset": "wide", "motion": "orbit", "panX": -0.18 },
+      "hudBadge": { "label": "SALDO", "value": "Rp 16.000.000", "accentColor": "#4ade80" },
+      "sfx": [{ "file": "sfx/coin.wav", "offsetMs": 1400, "volume": 0.55 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "adult",
+          "x": -0.2,
+          "z": 0.4,
+          "shirtColor": "#4f46e5",
+          "pantsColor": "#1e293b",
+          "glasses": true,
+          "expression": "wide_grin",
+          "action": "jump"
+        }
+      ],
+      "props": [
+        { "id": "pile", "type": "coin_pile", "x": 1.1, "y": 0, "z": 0.4 },
+        { "id": "bed", "type": "bed", "x": -1.5, "y": 0, "z": -1.6 }
+      ]
+    },
+    {
+      "id": "check-camera",
+      "narration": "Tapi tiap pagi kakiku pegal semua! Aku pasang kamera tersembunyi buat intip pas aku tidur.",
+      "emotion": "dramatic",
+      "pauseAfterMs": 90,
+      "environment": "bedroom",
+      "lighting": "night",
+      "camera": { "preset": "low_angle", "motion": "dolly_in", "panX": 0.1 },
+      "hudBadge": { "label": "JAM 03:14", "value": "MEREKAM", "accentColor": "#FF453A" },
+      "sfx": [{ "file": "sfx/tick.wav", "offsetMs": 900, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "adult",
+          "x": 0,
+          "z": 0.3,
+          "shirtColor": "#4f46e5",
+          "pantsColor": "#1e293b",
+          "expression": "panic",
+          "action": "panic_shake"
+        }
+      ],
+      "props": [
+        { "id": "tv", "type": "tv", "x": 1.35, "y": 0, "z": -1.4, "rotY": -0.45 },
+        { "id": "door", "type": "door", "x": -1.6, "y": 0, "z": -3.2 }
+      ]
+    },
+    {
+      "id": "forest-walk",
+      "narration": "Di rekaman, tubuhku jalan mengendap ke tengah hutan jam tiga pagi... senyum kaku sambil membawa sesuatu!",
+      "emotion": "panic",
+      "pauseAfterMs": 90,
+      "environment": "forest",
+      "lighting": "neon_red",
+      "particles": "embers",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "motion": "crash_zoom", "shake": 0.04 },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 1900, "volume": 0.8 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "adult",
+          "x": 0,
+          "z": 0.3,
+          "shirtColor": "#4f46e5",
+          "pantsColor": "#1e293b",
+          "expression": "wide_grin",
+          "action": "sneak",
+          "overheadText": "BUKAN AKU",
+          "overheadColor": "#ef4444"
+        }
+      ],
+      "props": [
+        { "id": "mirror", "type": "mirror", "x": 1.3, "y": 0, "z": -1.1, "rotY": -0.45 }
+      ]
+    },
+    {
+      "id": "app-voice",
+      "narration": "Terima kasih sudah menyewakan tubuhmu. Kontrakmu baru saja diperpanjang... selamanya.",
+      "voiceCast": "laura",
+      "emotion": "whisper",
+      "pauseAfterMs": 120,
+      "environment": "void_room",
+      "lighting": "neon_red",
+      "particles": "embers",
+      "camera": { "preset": "close_prop", "motion": "dolly_in", "targetX": 0, "targetY": 0.6 },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 2400, "volume": 0.75 }],
+      "characters": [],
+      "props": [
+        { "id": "phone", "type": "phone", "x": 0, "y": 0.25, "z": 0, "scale": 1.6, "spin": true }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "Kalau ditawari dua juta per jam sekarang, kamu tetap berani sewakan tidurmu? Komen di bawah!",
+      "voiceCast": "george",
+      "emotion": "dramatic",
+      "pauseAfterMs": 150,
+      "environment": "bedroom",
+      "lighting": "night",
+      "particles": "dust",
+      "camera": { "preset": "medium", "motion": "dolly_out", "panX": 0.08 },
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "adult",
+          "x": 0,
+          "z": 0.2,
+          "shirtColor": "#4f46e5",
+          "pantsColor": "#1e293b",
+          "expression": "shock",
+          "action": "heartbreak"
+        }
+      ],
+      "props": [
+        { "id": "phone", "type": "phone", "x": -1.1, "y": 0.5, "z": 0.3, "spin": true },
+        { "id": "timer", "type": "timer_box", "x": 1.2, "y": 1.0, "z": -0.8 }
+      ]
+    }
+  ]
+}

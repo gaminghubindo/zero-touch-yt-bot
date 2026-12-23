@@ -1,0 +1,215 @@
+{
+  "id": "ep10-fakta-aloha-243",
+  "title": "Kisah Nyata Atap Pesawat Terlepas di Ketinggian 24.000 Kaki! #Shorts",
+  "description": "Kisah nyata penerbangan Aloha 243 tahun 1988: atap kabin pesawat robek di ketinggian 7 kilometer saat terbang di atas lautan Hawaii, tapi seluruh penumpang selamat mendarat!\n\nKomen reaksi kamu kalau mengalami kejadian ini!\n\n#KisahNyata #Penerbangan #FaktaSejarah #Keajaiban #AnimasiIndonesia #Shorts",
+  "tags": [
+    "Shorts",
+    "KisahNyata",
+    "FaktaUnik",
+    "Sejarah",
+    "AnimasiIndonesia",
+    "PS1"
+  ],
+  "voiceCast": "george",
+  "bgm": "sfx/bgm-tension.wav",
+  "bgmVolume": 0.065,
+  "highlights": {
+    "atap": { "highlight": "red", "icon": "alert" },
+    "robek": { "highlight": "red", "icon": "fire" },
+    "langit": { "highlight": "cyan", "icon": "eye" },
+    "nyawa": { "highlight": "red", "icon": "heart" },
+    "ajaib": { "highlight": "yellow", "icon": "fire" },
+    "selamat": { "highlight": "green", "icon": "heart" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "Di ketinggian dua puluh empat ribu kaki di atas samudra... atap pesawat ini tiba-tiba terlepas dan hilang ditelan angin!",
+      "emotion": "panic",
+      "pauseAfterMs": 80,
+      "environment": "rooftop",
+      "lighting": "sad_blue",
+      "particles": "snow",
+      "flashAtStart": true,
+      "camera": { "preset": "wide", "motion": "crash_zoom", "shake": 0.045 },
+      "hudBadge": { "label": "KETINGGIAN", "value": "24.000 KAKI", "accentColor": "#FF453A" },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 1400, "volume": 0.7 }],
+      "characters": [
+        {
+          "id": "passenger_teen",
+          "variant": "teen",
+          "x": -0.65,
+          "z": 0.55,
+          "shirtColor": "#0284c7",
+          "pantsColor": "#1e293b",
+          "expression": "panic",
+          "action": "panic_shake"
+        }
+      ],
+      "props": [
+        { "id": "wing", "type": "airplane_wing", "x": 0.9, "y": 0.4, "z": -1.4 }
+      ]
+    },
+    {
+      "id": "open-sky",
+      "narration": "Sembilan puluh empat penumpang mendadak duduk menatap langit terbuka... diterpa angin lima ratus kilometer per jam yang memekakkan telinga!",
+      "emotion": "dramatic",
+      "pauseAfterMs": 90,
+      "environment": "void_room",
+      "lighting": "neon_red",
+      "particles": "embers",
+      "camera": { "preset": "medium", "motion": "orbit", "shake": 0.04 },
+      "sfx": [{ "file": "sfx/whoosh.wav", "offsetMs": 600, "volume": 0.55 }],
+      "characters": [
+        {
+          "id": "p1",
+          "variant": "elderly",
+          "x": -0.7,
+          "z": 0.45,
+          "shirtColor": "#f59e0b",
+          "pantsColor": "#1e293b",
+          "expression": "cry",
+          "action": "cry_heaving"
+        },
+        {
+          "id": "p2",
+          "variant": "teen",
+          "x": 0.7,
+          "z": 0.45,
+          "shirtColor": "#ec4899",
+          "pantsColor": "#1e293b",
+          "expression": "panic",
+          "action": "scream_rage"
+        }
+      ],
+      "props": [
+        { "id": "wing", "type": "airplane_wing", "x": 0.3, "y": 0.1, "z": -2.0 }
+      ]
+    },
+    {
+      "id": "pilot-fight",
+      "narration": "Kokpit ikut nyaris terputus. Pilot berjuang mati-matian melawan kemudi seberat batu demi menjaga nyawa sembilan puluh lima orang di belakangnya!",
+      "voiceCast": "harry",
+      "emotion": "angry",
+      "pauseAfterMs": 90,
+      "environment": "void_room",
+      "lighting": "neon_red",
+      "particles": "embers",
+      "flashAtStart": true,
+      "camera": { "preset": "low_angle", "motion": "dolly_in", "shake": 0.05 },
+      "hudBadge": { "label": "DARURAT", "value": "ALOHA 243", "accentColor": "#FF3B30" },
+      "sfx": [{ "file": "sfx/tick.wav", "offsetMs": 400, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "pilot",
+          "variant": "adult",
+          "x": 0,
+          "z": 0.45,
+          "shirtColor": "#f8fafc",
+          "pantsColor": "#0f172a",
+          "hatColor": "#1e3a8a",
+          "expression": "angry",
+          "action": "scream_rage",
+          "overheadText": "TAHAN!",
+          "overheadColor": "#FFE600"
+        }
+      ],
+      "props": [
+        { "id": "timer", "type": "timer_box", "x": 1.3, "y": 1.1, "z": -0.7 }
+      ]
+    },
+    {
+      "id": "bird-strike-tension",
+      "narration": "Satu mesin kiri ikut mati di tengah laut, sementara burung laut beterbangan di depan landasan Maui!",
+      "voiceCast": "george",
+      "emotion": "dramatic",
+      "pauseAfterMs": 80,
+      "environment": "street",
+      "lighting": "dusk",
+      "particles": "dust",
+      "camera": { "preset": "medium", "motion": "dolly_out", "panX": 0.12 },
+      "characters": [
+        {
+          "id": "seagull",
+          "variant": "bird",
+          "x": -0.8,
+          "y": 0.6,
+          "z": 0.4,
+          "rotY": 0.5,
+          "shirtColor": "#f8fafc",
+          "pantsColor": "#cbd5e1",
+          "expression": "shock",
+          "action": "jump"
+        }
+      ],
+      "props": [
+        { "id": "wing", "type": "airplane_wing", "x": 1.1, "y": 0.5, "z": -1.4 }
+      ]
+    },
+    {
+      "id": "miracle-landing",
+      "narration": "Tiga belas menit penuh doa yang terasa seumur hidup... pesawat tanpa atap itu akhirnya menyentuh landasan dengan ajaib! Sembilan puluh empat penumpang selamat!",
+      "voiceCast": "charlie",
+      "emotion": "excited",
+      "pauseAfterMs": 120,
+      "environment": "street",
+      "lighting": "day",
+      "particles": "sparkles",
+      "flashAtStart": true,
+      "camera": { "preset": "wide", "motion": "dolly_out", "panX": 0.15 },
+      "hudBadge": { "label": "MENDARAT", "value": "SELAMAT!", "accentColor": "#4ade80" },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 800, "volume": 0.45 }],
+      "characters": [
+        {
+          "id": "pilot",
+          "variant": "adult",
+          "x": -0.7,
+          "z": 0.45,
+          "shirtColor": "#f8fafc",
+          "pantsColor": "#0f172a",
+          "hatColor": "#1e3a8a",
+          "expression": "wide_grin",
+          "action": "jump"
+        },
+        {
+          "id": "passenger_teen",
+          "variant": "teen",
+          "x": 0.7,
+          "z": 0.55,
+          "shirtColor": "#0284c7",
+          "pantsColor": "#1e293b",
+          "expression": "cry",
+          "action": "heartbreak"
+        }
+      ],
+      "props": [
+        { "id": "wing", "type": "airplane_wing", "x": 0.2, "y": 0, "z": -2.6 }
+      ]
+    },
+    {
+      "id": "closing",
+      "narration": "Kisah nyata keajaiban penerbangan tahun seribu sembilan ratus delapan puluh delapan. Tekan like kalau merinding mendengarnya!",
+      "voiceCast": "george",
+      "emotion": "dramatic",
+      "pauseAfterMs": 150,
+      "environment": "street",
+      "lighting": "amber",
+      "particles": "sparkles",
+      "camera": { "preset": "medium", "motion": "dolly_in", "panX": 0.06 },
+      "characters": [
+        {
+          "id": "pilot",
+          "variant": "adult",
+          "x": 0,
+          "z": 0.45,
+          "shirtColor": "#f8fafc",
+          "pantsColor": "#0f172a",
+          "hatColor": "#1e3a8a",
+          "expression": "smile",
+          "action": "wave"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

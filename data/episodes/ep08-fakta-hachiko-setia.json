@@ -1,0 +1,315 @@
+{
+  "id": "ep08-fakta-hachiko-setia",
+  "title": "Kisah Nyata Anjing Menunggu Tuannya 10 Tahun di Stasiun #Shorts",
+  "description": "Kisah nyata paling menyayat hati dari Jepang: setiap sore Hachiko menunggu Profesor Ueno di Stasiun Shibuya, bahkan hingga 9 tahun 9 bulan setelah tuannya tiada.\n\nMenurutmu, kenapa kesetiaan hewan bisa sedalam ini? Tekan like dan tulis di komentar.\n\n#KisahNyata #Hachiko #CeritaSedih #FaktaUnik #AnimasiIndonesia #Shorts",
+  "tags": [
+    "Shorts",
+    "KisahNyata",
+    "Hachiko",
+    "CeritaSedih",
+    "FaktaMenarik",
+    "AnimasiIndonesia",
+    "PS1"
+  ],
+  "voiceCast": "brian",
+  "bgm": "sfx/bgm-sad.wav",
+  "bgmVolume": 0.06,
+  "highlights": {
+    "nyata": { "highlight": "yellow", "icon": "eye" },
+    "sepuluh": { "highlight": "yellow", "icon": "clock" },
+    "setia": { "highlight": "cyan", "icon": "heart" },
+    "tiada": { "highlight": "red", "icon": "skull" },
+    "kabur": { "highlight": "yellow", "icon": "fire" },
+    "salju": { "highlight": "cyan", "icon": "clock" },
+    "tangis": { "highlight": "cyan", "icon": "heart" },
+    "terakhir": { "highlight": "red", "icon": "heart" },
+    "cinta": { "highlight": "yellow", "icon": "heart" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "Kisah nyata anjing yang menunggu tuannya di stasiun... hampir sepuluh tahun.",
+      "emotion": "dramatic",
+      "pauseAfterMs": 70,
+      "environment": "station",
+      "lighting": "day",
+      "particles": "dust",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "motion": "dolly_in", "targetY": 1.0, "panX": 0.1 },
+      "hudBadge": { "label": "KISAH NYATA", "value": "TOKYO 1925", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 350, "volume": 0.35 }],
+      "characters": [
+        {
+          "id": "hachiko",
+          "variant": "dog",
+          "x": -0.05,
+          "z": 0.6,
+          "rotY": 0.15,
+          "shirtColor": "#d97706",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#dc2626",
+          "expression": "neutral",
+          "action": "pet_sit",
+          "scale": 1.12
+        }
+      ],
+      "props": [
+        { "id": "bench", "type": "bench", "x": -1.55, "y": 0, "z": -0.8 },
+        { "id": "train", "type": "train", "x": 0.5, "y": -0.32, "z": -4.2 }
+      ]
+    },
+    {
+      "id": "daily-bond",
+      "narration": "Tiap jam lima sore di Stasiun Shibuya, Profesor Ueno disambut pelukan anjingnya, Hachiko.",
+      "voiceCast": "lily",
+      "emotion": "happy",
+      "pauseAfterMs": 70,
+      "environment": "station",
+      "lighting": "amber",
+      "particles": "sparkles",
+      "camera": { "preset": "wide", "motion": "orbit", "panX": -0.22 },
+      "hudBadge": { "label": "JAM 17:00", "value": "PULANG KERJA", "accentColor": "#4ade80" },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 1000, "volume": 0.4 }],
+      "characters": [
+        {
+          "id": "ueno",
+          "variant": "elderly",
+          "x": 0.72,
+          "z": 0.2,
+          "rotY": -0.35,
+          "shirtColor": "#475569",
+          "pantsColor": "#1e293b",
+          "glasses": true,
+          "expression": "wide_grin",
+          "action": "wave"
+        },
+        {
+          "id": "hachiko",
+          "variant": "dog",
+          "x": -0.4,
+          "z": 0.6,
+          "rotY": 0.45,
+          "shirtColor": "#d97706",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#dc2626",
+          "expression": "smile",
+          "action": "jump",
+          "scale": 1.1
+        }
+      ],
+      "props": [
+        { "id": "bench", "type": "bench", "x": -1.7, "y": 0, "z": -0.9 },
+        { "id": "train", "type": "train", "x": 0.4, "y": -0.32, "z": -4.2 },
+        { "id": "tree", "type": "tree", "x": 3.0, "y": 0, "z": -2.2 }
+      ]
+    },
+    {
+      "id": "tragedy-strikes",
+      "narration": "Sampai suatu hari Profesor Ueno tiada... dan tak pernah naik kereta pulang lagi.",
+      "voiceCast": "brian",
+      "emotion": "sad",
+      "pauseAfterMs": 90,
+      "environment": "station",
+      "lighting": "sad_blue",
+      "particles": "rain",
+      "flashAtStart": true,
+      "camera": { "preset": "close_face", "motion": "crash_zoom", "targetY": 0.72, "panX": 0.05 },
+      "hudBadge": { "label": "MEI 1925", "value": "TAK KEMBALI", "accentColor": "#FF453A" },
+      "sfx": [{ "file": "sfx/vanish.wav", "offsetMs": 1400, "volume": 0.45 }],
+      "characters": [
+        {
+          "id": "hachiko",
+          "variant": "dog",
+          "x": 0,
+          "z": 0.15,
+          "rotY": 0.1,
+          "shirtColor": "#d97706",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#dc2626",
+          "expression": "cry",
+          "action": "cry_heaving",
+          "scale": 1.15
+        }
+      ],
+      "props": [
+        { "id": "bench", "type": "bench", "x": -1.45, "y": 0, "z": -0.8 },
+        { "id": "lamp", "type": "street_lamp", "x": 1.6, "y": 0, "z": -1.2 }
+      ]
+    },
+    {
+      "id": "refused-to-leave",
+      "narration": "Ia dipindah keluarga baru jauh dari kota, tapi kabur malam itu juga demi menatap pintu stasiun.",
+      "emotion": "sad",
+      "pauseAfterMs": 80,
+      "environment": "station",
+      "lighting": "night",
+      "particles": "rain",
+      "camera": { "preset": "low_angle", "motion": "dolly_in", "targetY": 0.9, "panX": 0.08 },
+      "hudBadge": { "label": "JANJI SETIA", "value": "TAHUN KE-3", "accentColor": "#38BDF8" },
+      "characters": [
+        {
+          "id": "hachiko",
+          "variant": "dog",
+          "x": -0.1,
+          "z": 0.5,
+          "rotY": -0.22,
+          "shirtColor": "#d97706",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#dc2626",
+          "expression": "cry",
+          "action": "heartbreak",
+          "scale": 1.12
+        }
+      ],
+      "props": [
+        { "id": "bench", "type": "bench", "x": 1.45, "y": 0, "z": -0.7 },
+        { "id": "lamp", "type": "street_lamp", "x": -1.65, "y": 0, "z": -1.1 }
+      ]
+    },
+    {
+      "id": "winter-snow",
+      "narration": "Hujan deras sampai badai salju... bulunya memutih tua, kakinya gemetar, tapi ia tak bergeser.",
+      "voiceCast": "lily",
+      "emotion": "sad",
+      "pauseAfterMs": 90,
+      "environment": "station",
+      "lighting": "sad_blue",
+      "particles": "snow",
+      "flashAtStart": true,
+      "camera": { "preset": "wide", "motion": "orbit", "targetY": 1.1, "panX": 0.25 },
+      "hudBadge": { "label": "MUSIM SALJU", "value": "TAHUN KE-7", "accentColor": "#e0f2fe" },
+      "characters": [
+        {
+          "id": "hachiko",
+          "variant": "dog",
+          "x": 0.1,
+          "z": 0.55,
+          "rotY": 0.1,
+          "shirtColor": "#b45309",
+          "pantsColor": "#f1f5f9",
+          "hatColor": "#dc2626",
+          "expression": "cry",
+          "action": "cry_heaving",
+          "scale": 1.1
+        }
+      ],
+      "props": [
+        { "id": "bench", "type": "bench", "x": -1.45, "y": 0, "z": -0.8 },
+        { "id": "tree", "type": "tree", "x": 2.1, "y": 0, "z": -1.5, "color": "#cbd5e1" }
+      ]
+    },
+    {
+      "id": "passengers-moved",
+      "narration": "Penumpang berhenti menyeka tangis... melihat mata tuanya terus mencari satu wajah di setiap kereta.",
+      "voiceCast": "brian",
+      "emotion": "dramatic",
+      "pauseAfterMs": 80,
+      "environment": "station",
+      "lighting": "dusk",
+      "particles": "dust",
+      "camera": { "preset": "medium", "motion": "dolly_in", "targetY": 1.15, "panX": -0.08 },
+      "characters": [
+        {
+          "id": "teen_kid",
+          "variant": "teen",
+          "x": -0.78,
+          "z": 0.12,
+          "rotY": 0.42,
+          "shirtColor": "#ec4899",
+          "pantsColor": "#1e293b",
+          "expression": "sad",
+          "action": "reach_out"
+        },
+        {
+          "id": "hachiko",
+          "variant": "dog",
+          "x": 0.45,
+          "z": 0.35,
+          "rotY": -0.18,
+          "shirtColor": "#b45309",
+          "pantsColor": "#f1f5f9",
+          "hatColor": "#dc2626",
+          "expression": "sad",
+          "action": "pet_sit",
+          "scale": 1.12
+        }
+      ],
+      "props": [
+        { "id": "train", "type": "train", "x": 0.2, "y": -0.32, "z": -4.2 }
+      ]
+    },
+    {
+      "id": "reunion-warmth",
+      "narration": "Sembilan tahun sembilan bulan setia... di napas terakhirnya di peron itu, Hachiko akhirnya bertemu lagi.",
+      "voiceCast": "brian",
+      "emotion": "cry",
+      "pauseAfterMs": 100,
+      "environment": "station",
+      "lighting": "amber",
+      "particles": "sparkles",
+      "flashAtStart": true,
+      "camera": { "preset": "wide", "motion": "dolly_out", "targetY": 1.15, "panX": 0.1 },
+      "hudBadge": { "label": "8 MARET 1935", "value": "9 THN 9 BLN", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 500, "volume": 0.4 }],
+      "characters": [
+        {
+          "id": "ueno_memory",
+          "variant": "elderly",
+          "x": -0.68,
+          "z": 0.05,
+          "rotY": 0.38,
+          "shirtColor": "#e2e8f0",
+          "pantsColor": "#64748b",
+          "glasses": true,
+          "expression": "smile",
+          "action": "reach_out"
+        },
+        {
+          "id": "hachiko",
+          "variant": "dog",
+          "x": 0.48,
+          "z": 0.45,
+          "rotY": -0.45,
+          "shirtColor": "#f59e0b",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#dc2626",
+          "expression": "smile",
+          "action": "reach_out",
+          "scale": 1.12
+        }
+      ],
+      "props": [
+        { "id": "bench", "type": "bench", "x": 1.75, "y": 0, "z": -1.1 }
+      ]
+    },
+    {
+      "id": "closing",
+      "narration": "Kisah nyata paling tulus. Tekan like dan tulis nama sahabat setiamu di komentar.",
+      "voiceCast": "lily",
+      "emotion": "sad",
+      "pauseAfterMs": 140,
+      "environment": "station",
+      "lighting": "amber",
+      "particles": "sparkles",
+      "camera": { "preset": "medium", "motion": "dolly_in", "targetY": 0.95, "panX": 0.05 },
+      "characters": [
+        {
+          "id": "hachiko",
+          "variant": "dog",
+          "x": 0,
+          "z": 0.65,
+          "rotY": 0.1,
+          "shirtColor": "#d97706",
+          "pantsColor": "#fef3c7",
+          "hatColor": "#dc2626",
+          "expression": "smile",
+          "action": "pet_sit",
+          "scale": 1.15
+        }
+      ],
+      "props": [
+        { "id": "bench", "type": "bench", "x": -1.5, "y": 0, "z": -0.9 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "ep04-teks-bohong",
+  "title": "Sekali Bohong Muncul Teks Raksasa di Kepala! #Shorts",
+  "description": "Mulai pagi ini setiap kali kamu berbohong, tulisan neon menyala di atas kepalamu! Bayangkan pas rapat kantor sama bos...\n\nKamu bakal jujur terus atau diam seribu bahasa? Like dan tulis komentar di bawah!\n\n#CeritaAnimasi #Komedi #Kantor #AnimasiIndonesia #Shorts",
+  "tags": [
+    "Shorts",
+    "CeritaAnimasi",
+    "Komedi",
+    "CeritaAbsurd",
+    "AnimasiIndonesia",
+    "PS1"
+  ],
+  "voiceCast": "jessica",
+  "bgm": "sfx/bgm-happy.wav",
+  "bgmVolume": 0.065,
+  "highlights": {
+    "bohong": { "highlight": "red", "icon": "alert" },
+    "neon": { "highlight": "cyan", "icon": "question" },
+    "keluarga": { "highlight": "yellow", "icon": "heart" },
+    "pecat": { "highlight": "red", "icon": "fire" },
+    "bosku": { "highlight": "yellow", "icon": "alert" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "Mulai jam delapan pagi, setiap kamu bohong kecil, teks neon raksasa langsung menyala di atas kepalamu!",
+      "emotion": "excited",
+      "pauseAfterMs": 90,
+      "environment": "office",
+      "lighting": "day",
+      "particles": "dust",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "motion": "crash_zoom", "panX": 0.12 },
+      "hudBadge": { "label": "STATUS KOTA", "value": "ANTI BOHONG", "accentColor": "#38BDF8" },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 400, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "teen",
+          "x": 0,
+          "z": 0.4,
+          "shirtColor": "#ec4899",
+          "pantsColor": "#1e293b",
+          "expression": "shock",
+          "action": "reach_out",
+          "overheadText": "JUJUR",
+          "overheadColor": "#4ade80"
+        }
+      ],
+      "props": [
+        { "id": "desk", "type": "desk", "x": 1.3, "y": 0, "z": -1.1 },
+        { "id": "chair", "type": "chair", "x": -1.2, "y": 0, "z": -0.9 }
+      ]
+    },
+    {
+      "id": "coworker-lie",
+      "narration": "Temen kantorku bilang, aku udah lembur semalaman. Eh langsung muncul lampu merah: BOHONG, dia main game!",
+      "emotion": "happy",
+      "pauseAfterMs": 90,
+      "environment": "office",
+      "lighting": "day",
+      "camera": { "preset": "wide", "motion": "orbit", "panX": -0.2 },
+      "hudBadge": { "label": "KEBOHONGAN", "value": "TERBONGKAR!", "accentColor": "#FF453A" },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 2200, "volume": 0.6 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "teen",
+          "x": -0.9,
+          "z": 0.6,
+          "rotY": 0.4,
+          "shirtColor": "#ec4899",
+          "pantsColor": "#1e293b",
+          "expression": "wide_grin",
+          "action": "point"
+        },
+        {
+          "id": "coworker",
+          "variant": "adult",
+          "x": 0.85,
+          "z": 0.1,
+          "rotY": -0.4,
+          "shirtColor": "#3b82f6",
+          "pantsColor": "#334155",
+          "expression": "panic",
+          "action": "sneak",
+          "overheadText": "BOHONG!",
+          "overheadColor": "#ef4444"
+        }
+      ],
+      "props": [
+        { "id": "desk", "type": "desk", "x": 0.8, "y": 0, "z": -1.4 }
+      ]
+    },
+    {
+      "id": "boss-speech",
+      "narration": "Siangnya bos galak kumpulin semua karyawan dan teriak bangga...",
+      "emotion": "smug",
+      "pauseAfterMs": 60,
+      "environment": "office",
+      "lighting": "dusk",
+      "camera": { "preset": "medium", "motion": "dolly_in", "panX": 0.1 },
+      "characters": [
+        {
+          "id": "boss",
+          "variant": "elderly",
+          "x": 0.2,
+          "z": -0.1,
+          "shirtColor": "#18181b",
+          "pantsColor": "#09090b",
+          "glasses": true,
+          "expression": "wide_grin",
+          "action": "wave"
+        }
+      ],
+      "props": [
+        { "id": "briefcase", "type": "briefcase", "x": 1.1, "y": 0, "z": 0.3 }
+      ]
+    },
+    {
+      "id": "boss-lie",
+      "narration": "Di perusahaan ini, kita semua sudah seperti keluarga, dan gaji kalian pasti naik!",
+      "voiceCast": "harry",
+      "emotion": "angry",
+      "pauseAfterMs": 100,
+      "environment": "office",
+      "lighting": "neon_red",
+      "particles": "embers",
+      "flashAtStart": true,
+      "camera": { "preset": "low_angle", "motion": "crash_zoom", "shake": 0.035 },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 2000, "volume": 0.85 }],
+      "characters": [
+        {
+          "id": "boss",
+          "variant": "elderly",
+          "x": 0,
+          "z": 0.1,
+          "shirtColor": "#18181b",
+          "pantsColor": "#09090b",
+          "glasses": true,
+          "expression": "panic",
+          "action": "scream_rage",
+          "overheadText": "BOHONG 100%",
+          "overheadColor": "#ef4444"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "silent-office",
+      "narration": "Lampu neon di atas kepala bos langsung nyala merah raksasa! Satu kantor langsung nahan tawa sambil lihatin dia terduduk malu.",
+      "voiceCast": "jessica",
+      "emotion": "happy",
+      "pauseAfterMs": 110,
+      "environment": "office",
+      "lighting": "day",
+      "particles": "sparkles",
+      "camera": { "preset": "wide", "motion": "dolly_out", "panX": 0.18 },
+      "hudBadge": { "label": "SKOR BOS", "value": "0% JUJUR", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/coin.wav", "offsetMs": 1200, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "teen",
+          "x": -0.75,
+          "z": 0.55,
+          "shirtColor": "#ec4899",
+          "pantsColor": "#1e293b",
+          "expression": "wide_grin",
+          "action": "jump",
+          "overheadText": "HAHAHA",
+          "overheadColor": "#4ade80"
+        },
+        {
+          "id": "boss",
+          "variant": "elderly",
+          "x": 0.9,
+          "z": -0.3,
+          "rotY": -0.35,
+          "shirtColor": "#18181b",
+          "pantsColor": "#09090b",
+          "expression": "cry",
+          "action": "heartbreak",
+          "overheadText": "MALU",
+          "overheadColor": "#ef4444"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "cta",
+      "narration": "Kalau aturan ini beneran ada besok, siapa di hidupmu yang teksnya bakal paling besar? Tulis di kolom komentar!",
+      "emotion": "excited",
+      "pauseAfterMs": 160,
+      "environment": "office",
+      "lighting": "dusk",
+      "particles": "sparkles",
+      "camera": { "preset": "close_face", "motion": "dolly_in", "panX": 0.08 },
+      "sfx": [{ "file": "sfx/whoosh.wav", "offsetMs": 100, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "teen",
+          "x": 0,
+          "z": 0.25,
+          "shirtColor": "#ec4899",
+          "pantsColor": "#1e293b",
+          "expression": "smug",
+          "action": "point",
+          "overheadText": "SIAPA?",
+          "overheadColor": "#FFE600"
+        }
+      ],
+      "props": []
+    }
+  ]
+}

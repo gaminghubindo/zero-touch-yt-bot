@@ -9,10 +9,20 @@
   },
   "private": true,
   "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/captions": "4.0.549",
     "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "@types/three": "^0.187.0",
+    "googleapis": "^191.0.0",
+    "msedge-tts": "^2.1.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.549"
+    "remotion": "4.0.549",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.549",
@@ -26,7 +36,14 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "build:episode": "node scripts/build-episode.mjs",
+    "render:episode": "node scripts/render-episode.mjs",
+    "youtube:auth": "node scripts/youtube-auth.mjs",
+    "youtube:upload": "node scripts/youtube-upload.mjs",
+    "elevenlabs:voices": "node scripts/elevenlabs-voices.mjs",
+    "daily:run": "node scripts/daily-pipeline.mjs",
+    "daily:dry": "node scripts/daily-pipeline.mjs --dry-run"
   },
   "allowScripts": {
     "esbuild": false

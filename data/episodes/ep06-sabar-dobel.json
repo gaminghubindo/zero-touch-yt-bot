@@ -1,0 +1,208 @@
+{
+  "id": "ep06-sabar-dobel",
+  "title": "Tahan Marah = Kekuatan Naik 2x Lipat! Sampai... #Shorts",
+  "description": "Setiap kamu sabar saat dihina, kekuatanmu naik 2x lipat! Tapi kalau meterannya penuh 100%, emosi itu nggak bisa dibendung lagi...\n\nKamu tim sabar terus atau langsung balas? Like & komen pengalamanmu!\n\n#CeritaAnimasi #Karma #Komedi #AnimasiIndonesia #Shorts",
+  "tags": [
+    "Shorts",
+    "CeritaAnimasi",
+    "Karma",
+    "CeritaAbsurd",
+    "AnimasiIndonesia",
+    "PS1"
+  ],
+  "voiceCast": "charlie",
+  "bgm": "sfx/bgm-chaos.wav",
+  "bgmVolume": 0.065,
+  "highlights": {
+    "sabar": { "highlight": "cyan", "icon": "clock" },
+    "dihina": { "highlight": "red", "icon": "fire" },
+    "dobel": { "highlight": "yellow", "icon": "fire" },
+    "lipat": { "highlight": "yellow", "icon": "fire" },
+    "penuh": { "highlight": "red", "icon": "alert" },
+    "marah": { "highlight": "red", "icon": "fire" },
+    "terbang": { "highlight": "yellow", "icon": "coin" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "Setiap remaja ini tahan amarah pas dihina, kekuatannya langsung naik dua kali lipat! Tapi bahaya kalau meterannya penuh.",
+      "emotion": "excited",
+      "pauseAfterMs": 90,
+      "environment": "street",
+      "lighting": "day",
+      "particles": "dust",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "motion": "dolly_in", "panX": 0.14 },
+      "hudBadge": { "label": "LEVEL SABAR", "value": "2X", "accentColor": "#38BDF8" },
+      "sfx": [{ "file": "sfx/tick.wav", "offsetMs": 500, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "teen",
+          "x": 0,
+          "z": 0.4,
+          "shirtColor": "#16a34a",
+          "pantsColor": "#1e293b",
+          "expression": "smile",
+          "action": "walk"
+        }
+      ],
+      "props": [
+        { "id": "lamp", "type": "street_lamp", "x": -1.5, "y": 0, "z": -0.7 },
+        { "id": "tree", "type": "tree", "x": 1.9, "y": 0, "z": -2.2 }
+      ]
+    },
+    {
+      "id": "bully-yells",
+      "narration": "Minggir kamu bocah miskin! Jangan halangi jalan orang kaya!",
+      "voiceCast": "harry",
+      "emotion": "angry",
+      "pauseAfterMs": 80,
+      "environment": "street",
+      "lighting": "dusk",
+      "camera": { "preset": "low_angle", "motion": "crash_zoom", "shake": 0.03 },
+      "hudBadge": { "label": "KEKUATAN", "value": "64X", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 900, "volume": 0.6 }],
+      "characters": [
+        {
+          "id": "bully",
+          "variant": "adult",
+          "x": 0.45,
+          "z": 0.25,
+          "rotY": -0.4,
+          "shirtColor": "#dc2626",
+          "pantsColor": "#09090b",
+          "glasses": true,
+          "expression": "angry",
+          "action": "scream_rage"
+        },
+        {
+          "id": "mc",
+          "variant": "teen",
+          "x": -0.75,
+          "z": 0.6,
+          "rotY": 0.4,
+          "shirtColor": "#16a34a",
+          "pantsColor": "#1e293b",
+          "expression": "sad",
+          "action": "kneel"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "hold-back",
+      "narration": "Dia senyum diam aja. Dihina lagi, dia tetap sabar... sampai kekuatannya tembus seribu kali lipat!",
+      "voiceCast": "charlie",
+      "emotion": "smug",
+      "pauseAfterMs": 90,
+      "environment": "street",
+      "lighting": "dusk",
+      "particles": "embers",
+      "camera": { "preset": "close_face", "motion": "dolly_in", "panX": 0.1 },
+      "hudBadge": { "label": "KEKUATAN", "value": "1024X!", "accentColor": "#fb923c" },
+      "sfx": [{ "file": "sfx/coin.wav", "offsetMs": 1400, "volume": 0.55 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "teen",
+          "x": 0,
+          "z": 0.35,
+          "shirtColor": "#16a34a",
+          "pantsColor": "#1e293b",
+          "expression": "smug",
+          "action": "blink_fast",
+          "overheadText": "SABAR...",
+          "overheadColor": "#FFE600"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "snap-moment",
+      "narration": "Eh preman itu nyenggol es teh kesukaannya sampai tumpah! Meteran sabarnya langsung meledak!",
+      "emotion": "angry",
+      "pauseAfterMs": 80,
+      "environment": "street",
+      "lighting": "neon_red",
+      "particles": "embers",
+      "flashAtStart": true,
+      "camera": { "preset": "low_angle", "motion": "crash_zoom", "shake": 0.055 },
+      "hudBadge": { "label": "LIMIT PENUH!", "value": "9999%", "accentColor": "#FF3B30" },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 1800, "volume": 0.9 }],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "teen",
+          "x": 0,
+          "z": 0.25,
+          "shirtColor": "#16a34a",
+          "pantsColor": "#1e293b",
+          "expression": "angry",
+          "action": "scream_rage",
+          "overheadText": "HABIS!",
+          "overheadColor": "#ef4444"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "karma-payoff",
+      "narration": "Dia cuma tepuk bahunya pelan sekali... dan si preman langsung terbang nembus tiga warung bakso sekaligus!",
+      "emotion": "happy",
+      "pauseAfterMs": 110,
+      "environment": "market",
+      "lighting": "day",
+      "particles": "sparkles",
+      "flashAtStart": true,
+      "camera": { "preset": "wide", "motion": "orbit", "shake": 0.03 },
+      "hudBadge": { "label": "KARMA", "value": "INSTAN", "accentColor": "#4ade80" },
+      "sfx": [
+        { "file": "sfx/whoosh.wav", "offsetMs": 1300, "volume": 0.65 },
+        { "file": "sfx/boom.wav", "offsetMs": 2100, "volume": 0.7 }
+      ],
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "teen",
+          "x": -0.4,
+          "z": 0.6,
+          "shirtColor": "#16a34a",
+          "pantsColor": "#1e293b",
+          "glasses": true,
+          "expression": "wide_grin",
+          "action": "jump"
+        }
+      ],
+      "props": [
+        { "id": "chest", "type": "chest", "x": 1.2, "y": 0, "z": -0.5, "disappearOffsetMs": 1600 }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "Pelajaran hari ini: jangan pernah remehkan kesabaran orang pendiam! Komen kalau kamu pernah nahan marah begini.",
+      "emotion": "excited",
+      "pauseAfterMs": 150,
+      "environment": "street",
+      "lighting": "dusk",
+      "particles": "sparkles",
+      "camera": { "preset": "medium", "motion": "dolly_out", "panX": 0.1 },
+      "characters": [
+        {
+          "id": "mc",
+          "variant": "teen",
+          "x": 0,
+          "z": 0.25,
+          "shirtColor": "#16a34a",
+          "pantsColor": "#1e293b",
+          "glasses": true,
+          "expression": "smug",
+          "action": "point"
+        }
+      ],
+      "props": [
+        { "id": "btn", "type": "red_button", "x": 1.1, "y": 0, "z": 0.3 }
+      ]
+    }
+  ]
+}

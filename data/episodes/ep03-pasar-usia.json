@@ -1,0 +1,199 @@
+{
+  "id": "ep03-pasar-usia",
+  "title": "Pasar Malam Serba Gratis, Bayarnya Pakai Umur! #Shorts",
+  "description": "Semua barang di pasar malam ini gratis! Tapi tiap barang memotong jam hidupmu di dinding.\n\nKalau masuk pasar ini, kamu ambil apa atau langsung kabur? Komen dan subscribe!\n\n#CeritaAnimasi #PasarMalam #CeritaAbsurd #AnimasiIndonesia #Shorts",
+  "tags": [
+    "Shorts",
+    "CeritaAnimasi",
+    "CeritaAbsurd",
+    "AnimasiIndonesia",
+    "PS1",
+    "Eksperimen"
+  ],
+  "voiceCast": "charlie",
+  "bgm": "sfx/bgm-tension.wav",
+  "highlights": {
+    "gratis": { "highlight": "yellow", "icon": "coin" },
+    "umurmu": { "highlight": "red", "icon": "clock" },
+    "menit": { "highlight": "yellow", "icon": "clock" },
+    "seram": { "highlight": "red", "icon": "skull" },
+    "cermin": { "highlight": "cyan", "icon": "question" },
+    "empat": { "highlight": "red", "icon": "alert" },
+    "puluh": { "highlight": "red", "icon": "alert" },
+    "tahun": { "highlight": "red", "icon": "skull" },
+    "subscribe": { "highlight": "yellow", "icon": "fire" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "Semua barang di pasar malam ini ditulis gratis! Tapi kasirnya langsung memotong umurmu tiap satu barang.",
+      "emotion": "excited",
+      "pauseAfterMs": 100,
+      "environment": "market",
+      "lighting": "dusk",
+      "particles": "dust",
+      "flashAtStart": true,
+      "camera": { "preset": "wide", "panX": 0.16, "zoomOffset": -0.25 },
+      "hudBadge": { "label": "SISA UMUR", "value": "52 TAHUN", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/tick.wav", "offsetMs": 600, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "shopkeeper",
+          "x": 0,
+          "z": -1.2,
+          "shirtColor": "#0f766e",
+          "pantsColor": "#1e293b",
+          "hatColor": "#facc15",
+          "expression": "smug",
+          "action": "wave"
+        },
+        {
+          "id": "mc",
+          "x": -0.9,
+          "z": 1.1,
+          "rotY": 0.45,
+          "shirtColor": "#e11d48",
+          "pantsColor": "#1e293b",
+          "expression": "shock",
+          "action": "idle"
+        }
+      ],
+      "props": [
+        { "id": "chest", "type": "chest", "x": 1.1, "y": 0.9, "z": -1.8 },
+        { "id": "hourglass", "type": "hourglass", "x": -1.1, "y": 1.0, "z": -1.8, "spin": true }
+      ]
+    },
+    {
+      "id": "shopping-spree",
+      "narration": "Pikirku cuma kepotong lima menit! Aku borong peti emas, koper mewah, sama lampu antik!",
+      "emotion": "happy",
+      "pauseAfterMs": 90,
+      "environment": "market",
+      "lighting": "dusk",
+      "particles": "sparkles",
+      "camera": { "preset": "medium", "panX": -0.18, "zoomOffset": -0.15 },
+      "hudBadge": { "label": "HARGA", "value": "-15 MENIT", "accentColor": "#4ade80" },
+      "sfx": [{ "file": "sfx/coin.wav", "offsetMs": 1400, "volume": 0.55 }],
+      "characters": [
+        {
+          "id": "mc",
+          "x": 0,
+          "z": 0.9,
+          "shirtColor": "#e11d48",
+          "pantsColor": "#1e293b",
+          "glasses": true,
+          "expression": "wide_grin",
+          "action": "jump"
+        }
+      ],
+      "props": [
+        { "id": "chest", "type": "chest", "x": -1.2, "y": 0, "z": 0.6 },
+        { "id": "briefcase", "type": "briefcase", "x": 1.1, "y": 0, "z": 0.7 }
+      ]
+    },
+    {
+      "id": "creepy-seller",
+      "narration": "Pas aku iseng ambil satu tombol merah tanpa label, penjualnya bisik pelan...",
+      "emotion": "dramatic",
+      "pauseAfterMs": 60,
+      "environment": "market",
+      "lighting": "night",
+      "camera": { "preset": "low_angle", "shake": 0.02 },
+      "hudBadge": { "label": "HARGA", "value": "???", "accentColor": "#FF3B30" },
+      "sfx": [{ "file": "sfx/tick.wav", "offsetMs": 1400, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "shopkeeper",
+          "x": 0.2,
+          "z": -0.7,
+          "shirtColor": "#0f766e",
+          "pantsColor": "#1e293b",
+          "expression": "wide_grin",
+          "action": "idle"
+        }
+      ],
+      "props": [
+        { "id": "btn", "type": "red_button", "x": -0.7, "y": 0.1, "z": 0.5 }
+      ]
+    },
+    {
+      "id": "seller-whisper",
+      "narration": "Barang yang itu... tidak bisa dikembalikan ya, anak muda.",
+      "voiceCast": "callum",
+      "emotion": "whisper",
+      "pauseAfterMs": 120,
+      "environment": "market",
+      "lighting": "neon_red",
+      "camera": { "preset": "close_face", "targetX": 0.15, "zoomOffset": -0.1 },
+      "characters": [
+        {
+          "id": "shopkeeper",
+          "x": 0.1,
+          "z": -0.4,
+          "shirtColor": "#0f766e",
+          "pantsColor": "#1e293b",
+          "expression": "smug",
+          "action": "point"
+        }
+      ],
+      "props": []
+    },
+    {
+      "id": "twist",
+      "narration": "Nyampe rumah aku langsung ngaca di cermin, dan rambutku udah putih semua! Tombol tadi harganya empat puluh tahun!",
+      "voiceCast": "charlie",
+      "emotion": "panic",
+      "pauseAfterMs": 140,
+      "environment": "bedroom",
+      "lighting": "neon_red",
+      "particles": "embers",
+      "flashAtStart": true,
+      "camera": { "preset": "close_face", "shake": 0.045 },
+      "hudBadge": { "label": "SISA UMUR", "value": "2 HARI", "accentColor": "#FF3B30" },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 1800, "volume": 0.85 }],
+      "characters": [
+        {
+          "id": "mc",
+          "x": -0.25,
+          "z": 0.3,
+          "rotY": 0.3,
+          "shirtColor": "#e11d48",
+          "pantsColor": "#1e293b",
+          "hairColor": "#e2e8f0",
+          "expression": "panic",
+          "action": "panic_shake"
+        }
+      ],
+      "props": [
+        { "id": "mirror", "type": "mirror", "x": 1.0, "y": 0, "z": -0.7, "rotY": -0.45 }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "Kalau kamu masuk pasar malam ini, ambil barang apa atau langsung kabur? Komen dan subscribe ya!",
+      "emotion": "excited",
+      "pauseAfterMs": 180,
+      "environment": "void_room",
+      "lighting": "neon_red",
+      "particles": "embers",
+      "camera": { "preset": "medium", "panX": 0.12 },
+      "sfx": [{ "file": "sfx/whoosh.wav", "offsetMs": 100, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "mc",
+          "x": 0,
+          "z": 0.2,
+          "shirtColor": "#e11d48",
+          "pantsColor": "#1e293b",
+          "hairColor": "#e2e8f0",
+          "expression": "shock",
+          "action": "idle"
+        }
+      ],
+      "props": [
+        { "id": "btn", "type": "red_button", "x": -1.1, "y": 0, "z": 0.4 },
+        { "id": "hourglass", "type": "hourglass", "x": 1.2, "y": 0, "z": 0.2, "spin": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": "ep01-kedip-utang",
+  "title": "Kedip Sekali Utang Lunas 100 Ribu, Tapi... #Shorts",
+  "description": "Setiap kali kamu kedip hari ini, utangmu lunas Rp 100.000. Masalahnya, satu benda di kamarmu langsung hilang selamanya.\n\nBerani kedip berapa kali? Tulis di komentar dan subscribe buat eksperimen gila berikutnya!\n\n#CeritaAnimasi #Eksperimen #CeritaAbsurd #AnimasiIndonesia #Shorts",
+  "tags": [
+    "Shorts",
+    "CeritaAnimasi",
+    "CeritaAbsurd",
+    "AnimasiIndonesia",
+    "PS1",
+    "StoryTime",
+    "Eksperimen"
+  ],
+  "voice": "id-ID-GadisNeural",
+  "rate": 1.07,
+  "bgm": "sfx/bgm-tension.wav",
+  "highlights": {
+    "kedip": { "highlight": "yellow", "icon": "eye" },
+    "lunas": { "highlight": "yellow", "icon": "coin" },
+    "seratus": { "highlight": "yellow", "icon": "none" },
+    "ribu": { "highlight": "yellow", "icon": "none" },
+    "hilang": { "highlight": "red", "icon": "alert" },
+    "selamanya": { "highlight": "red", "icon": "none" },
+    "sejuta": { "highlight": "yellow", "icon": "coin" },
+    "lenyap": { "highlight": "red", "icon": "alert" },
+    "juta": { "highlight": "yellow", "icon": "none" },
+    "kasurku": { "highlight": "red", "icon": "none" },
+    "tivi": { "highlight": "red", "icon": "none" },
+    "panik": { "highlight": "red", "icon": "alert" },
+    "nol": { "highlight": "yellow", "icon": "coin" },
+    "kosong": { "highlight": "red", "icon": "none" },
+    "pintu": { "highlight": "red", "icon": "door" },
+    "berapa": { "highlight": "yellow", "icon": "question" },
+    "subscribe": { "highlight": "yellow", "icon": "fire" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "Setiap kali kamu kedip hari ini, utangmu lunas seratus ribu. Tapi satu benda di kamarmu langsung hilang selamanya.",
+      "pauseAfterMs": 120,
+      "environment": "bedroom",
+      "lighting": "day",
+      "camera": { "preset": "medium", "panX": 0.16, "zoomOffset": -0.22 },
+      "hudBadge": { "label": "SISA UTANG", "value": "Rp 5.000.000", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/tick.wav", "offsetMs": 400, "volume": 0.4 }],
+      "characters": [
+        {
+          "id": "mc",
+          "x": 0,
+          "z": 0.3,
+          "shirtColor": "#7c3aed",
+          "pantsColor": "#1e293b",
+          "expression": "shock",
+          "action": "blink_fast"
+        }
+      ],
+      "props": [
+        { "id": "bed", "type": "bed", "x": -1.5, "y": 0, "z": -1.7, "rotY": 0.25 },
+        { "id": "tv", "type": "tv", "x": 1.45, "y": 0, "z": -1.8, "rotY": -0.4 },
+        { "id": "poster", "type": "poster", "x": 0.75, "y": 2.3, "z": -3.3 },
+        { "id": "sandal", "type": "sandal", "x": -0.75, "y": 0, "z": 0.9 },
+        { "id": "coin", "type": "coin", "x": 0.9, "y": 1.65, "z": 0.4, "spin": true }
+      ]
+    },
+    {
+      "id": "first-blinks",
+      "narration": "Awalnya aku seneng banget! Aku sengaja kedip sepuluh kali, sejuta langsung cair.",
+      "pauseAfterMs": 90,
+      "environment": "bedroom",
+      "lighting": "day",
+      "camera": { "preset": "close_face", "panX": 0.12, "zoomOffset": -0.1 },
+      "hudBadge": { "label": "UTANG TURUN", "value": "Rp 4.000.000", "accentColor": "#4ade80" },
+      "sfx": [
+        { "file": "sfx/coin.wav", "offsetMs": 1400, "volume": 0.55 },
+        { "file": "sfx/coin.wav", "offsetMs": 2200, "volume": 0.55 }
+      ],
+      "characters": [
+        {
+          "id": "mc",
+          "x": 0,
+          "z": 0.3,
+          "shirtColor": "#7c3aed",
+          "pantsColor": "#1e293b",
+          "glasses": true,
+          "expression": "wide_grin",
+          "action": "blink_fast"
+        }
+      ],
+      "props": [
+        { "id": "coin_pile", "type": "coin_pile", "x": 0.85, "y": 0, "z": 0.7, "appearOffsetMs": 1200 },
+        { "id": "bed", "type": "bed", "x": -1.5, "y": 0, "z": -1.7, "rotY": 0.25 }
+      ]
+    },
+    {
+      "id": "cheap-losses",
+      "narration": "Cuma sandal jepit sama poster dinding yang lenyap. Ah, murah banget!",
+      "pauseAfterMs": 100,
+      "environment": "bedroom",
+      "lighting": "day",
+      "camera": { "preset": "wide", "panX": -0.2, "zoomOffset": -0.2 },
+      "hudBadge": { "label": "BARANG HILANG", "value": "2 ITEM", "accentColor": "#FFE600" },
+      "sfx": [
+        { "file": "sfx/vanish.wav", "offsetMs": 600, "volume": 0.55 },
+        { "file": "sfx/vanish.wav", "offsetMs": 1700, "volume": 0.55 }
+      ],
+      "characters": [
+        {
+          "id": "mc",
+          "x": -0.2,
+          "z": 0.3,
+          "shirtColor": "#7c3aed",
+          "pantsColor": "#1e293b",
+          "glasses": true,
+          "expression": "smug",
+          "action": "idle"
+        }
+      ],
+      "props": [
+        { "id": "sandal", "type": "sandal", "x": -0.8, "y": 0, "z": 1.1, "disappearOffsetMs": 600 },
+        { "id": "poster", "type": "poster", "x": 0.75, "y": 2.3, "z": -3.3, "disappearOffsetMs": 1700 },
+        { "id": "bed", "type": "bed", "x": -1.5, "y": 0, "z": -1.7, "rotY": 0.25 },
+        { "id": "tv", "type": "tv", "x": 1.45, "y": 0, "z": -1.8, "rotY": -0.4 },
+        { "id": "door", "type": "door", "x": 1.85, "y": 0, "z": -3.3 }
+      ]
+    },
+    {
+      "id": "greedy-blinks",
+      "narration": "Utangku tinggal tiga juta. Aku kedip makin kenceng. Eh, kasurku hilang! Kedip lagi, tivi juga lenyap!",
+      "pauseAfterMs": 110,
+      "environment": "bedroom",
+      "lighting": "dusk",
+      "camera": { "preset": "wide", "shake": 0.025, "panX": 0.22 },
+      "hudBadge": { "label": "SISA UTANG", "value": "Rp 1.200.000", "accentColor": "#fb923c" },
+      "sfx": [
+        { "file": "sfx/vanish.wav", "offsetMs": 2200, "volume": 0.6 },
+        { "file": "sfx/vanish.wav", "offsetMs": 3900, "volume": 0.65 }
+      ],
+      "characters": [
+        {
+          "id": "mc",
+          "x": 0,
+          "z": 0.2,
+          "shirtColor": "#7c3aed",
+          "pantsColor": "#1e293b",
+          "expression": "shock",
+          "action": "blink_fast"
+        }
+      ],
+      "props": [
+        { "id": "bed", "type": "bed", "x": -1.5, "y": 0, "z": -1.7, "rotY": 0.25, "disappearOffsetMs": 2200 },
+        { "id": "tv", "type": "tv", "x": 1.45, "y": 0, "z": -1.8, "rotY": -0.4, "disappearOffsetMs": 3900 },
+        { "id": "door", "type": "door", "x": 1.85, "y": 0, "z": -3.3 }
+      ]
+    },
+    {
+      "id": "dust-panic",
+      "narration": "Panik, mataku malah kelilipan debu! Aku kedip nggak berhenti sampai kamar ini beneran kosong melompong!",
+      "pauseAfterMs": 140,
+      "environment": "bedroom",
+      "lighting": "neon_red",
+      "camera": { "preset": "low_angle", "shake": 0.045, "zoomOffset": -0.3 },
+      "hudBadge": { "label": "UTANG LUNAS!", "value": "Rp 0", "accentColor": "#FF3B30" },
+      "sfx": [
+        { "file": "sfx/vanish.wav", "offsetMs": 1100, "volume": 0.6 },
+        { "file": "sfx/boom.wav", "offsetMs": 3400, "volume": 0.7 }
+      ],
+      "characters": [
+        {
+          "id": "mc",
+          "x": 0,
+          "z": 0.2,
+          "shirtColor": "#7c3aed",
+          "pantsColor": "#1e293b",
+          "expression": "panic",
+          "action": "panic_shake"
+        }
+      ],
+      "props": [
+        { "id": "chair", "type": "chair", "x": -1.2, "y": 0, "z": -1.2, "disappearOffsetMs": 1100 },
+        { "id": "lamp", "type": "lamp", "x": 1.3, "y": 0, "z": -1.5, "disappearOffsetMs": 2200 },
+        { "id": "door", "type": "door", "x": 1.85, "y": 0, "z": -3.3 }
+      ]
+    },
+    {
+      "id": "relief-twist",
+      "narration": "Untung utangku nol rupiah. Aku merem lega satu detik, dan pas melek, pintu kamarku juga ikut hilang!",
+      "pauseAfterMs": 160,
+      "environment": "bedroom",
+      "lighting": "night",
+      "camera": { "preset": "wide", "shake": 0.015, "zoomOffset": 0.2 },
+      "hudBadge": { "label": "KELUAR?", "value": "TERKUNCI", "accentColor": "#FF3B30" },
+      "sfx": [
+        { "file": "sfx/vanish.wav", "offsetMs": 3300, "volume": 0.7 },
+        { "file": "sfx/boom.wav", "offsetMs": 3600, "volume": 0.85 }
+      ],
+      "characters": [
+        {
+          "id": "mc",
+          "x": -0.3,
+          "z": 0.4,
+          "rotY": 0.3,
+          "shirtColor": "#7c3aed",
+          "pantsColor": "#1e293b",
+          "expression": "cry",
+          "action": "kneel"
+        }
+      ],
+      "props": [
+        { "id": "door", "type": "door", "x": 1.75, "y": 0, "z": -3.3, "disappearOffsetMs": 3300 },
+        { "id": "coin_pile", "type": "coin_pile", "x": -1.35, "y": 0, "z": 0.6 }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "Kalau kamu dikasih aturan ini, berani kedip berapa kali? Tulis di komentar dan subscribe buat eksperimen gila besok!",
+      "pauseAfterMs": 200,
+      "environment": "void_room",
+      "lighting": "neon_red",
+      "camera": { "preset": "close_face", "panX": 0.08, "zoomOffset": -0.15 },
+      "sfx": [{ "file": "sfx/coin.wav", "offsetMs": 100, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "mc",
+          "x": 0,
+          "z": 0.2,
+          "shirtColor": "#7c3aed",
+          "pantsColor": "#1e293b",
+          "expression": "shock",
+          "action": "idle"
+        }
+      ],
+      "props": [
+        { "id": "coin", "type": "coin", "x": -0.95, "y": 1.65, "z": 0.4, "spin": true },
+        { "id": "timer", "type": "timer_box", "x": 1.2, "y": 1.1, "z": -1.1 }
+      ]
+    }
+  ]
+}

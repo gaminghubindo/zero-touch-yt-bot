@@ -1,0 +1,248 @@
+{
+  "id": "ep02-lampu-merah",
+  "title": "Dapet 5 Juta Tiap Detik Lampu Merah, Tapi... #Shorts",
+  "description": "Lampu merah ini membayarmu Rp 5 juta per detik! Tapi setiap detik, satu orang yang kamu sayang langsung lupa siapa kamu.\n\nKamu berhenti di detik ke berapa? Tulis di komentar dan subscribe buat cerita seru besok!\n\n#CeritaAnimasi #Eksperimen #CeritaSedih #AnimasiIndonesia #Shorts",
+  "tags": [
+    "Shorts",
+    "CeritaAnimasi",
+    "CeritaSedih",
+    "AnimasiIndonesia",
+    "PS1",
+    "Eksperimen"
+  ],
+  "voiceCast": "chris",
+  "bgm": "sfx/bgm-sad.wav",
+  "highlights": {
+    "lima": { "highlight": "yellow", "icon": "coin" },
+    "juta": { "highlight": "yellow", "icon": "coin" },
+    "merah": { "highlight": "red", "icon": "alert" },
+    "lupa": { "highlight": "cyan", "icon": "question" },
+    "ratusan": { "highlight": "yellow", "icon": "coin" },
+    "siapa": { "highlight": "cyan", "icon": "question" },
+    "maling": { "highlight": "red", "icon": "alert" },
+    "ibuku": { "highlight": "cyan", "icon": "heart" },
+    "sendirian": { "highlight": "cyan", "icon": "skull" },
+    "subscribe": { "highlight": "yellow", "icon": "fire" }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "Lampu merah ini membayarmu lima juta per detik! Tapi setiap detik, satu orang yang kamu sayang langsung lupa siapa kamu.",
+      "emotion": "excited",
+      "pauseAfterMs": 110,
+      "environment": "street",
+      "lighting": "day",
+      "particles": "sparkles",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "panX": 0.18, "zoomOffset": -0.25 },
+      "hudBadge": { "label": "SALDO", "value": "Rp 5.000.000", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/coin.wav", "offsetMs": 500, "volume": 0.55 }],
+      "characters": [
+        {
+          "id": "mc",
+          "x": -0.3,
+          "z": 0.6,
+          "shirtColor": "#2563eb",
+          "pantsColor": "#0f172a",
+          "expression": "shock",
+          "action": "idle"
+        }
+      ],
+      "props": [
+        { "id": "tl", "type": "traffic_light", "x": 1.45, "y": 0, "z": -0.3, "rotY": -0.3 },
+        { "id": "coin", "type": "coin", "x": -1.1, "y": 1.7, "z": 0.7, "spin": true }
+      ]
+    },
+    {
+      "id": "greedy-wait",
+      "narration": "Lampu merahnya sembilan puluh detik! Aku ketawa santai sambil ngitung koper uang ratusan juta.",
+      "voiceCast": "chris",
+      "emotion": "happy",
+      "pauseAfterMs": 100,
+      "environment": "street",
+      "lighting": "dusk",
+      "particles": "sparkles",
+      "camera": { "preset": "wide", "panX": -0.22, "zoomOffset": -0.2 },
+      "hudBadge": { "label": "SALDO", "value": "Rp 250.000.000", "accentColor": "#4ade80" },
+      "sfx": [{ "file": "sfx/coin.wav", "offsetMs": 1900, "volume": 0.55 }],
+      "characters": [
+        {
+          "id": "mc",
+          "x": -0.45,
+          "z": 0.65,
+          "shirtColor": "#2563eb",
+          "pantsColor": "#0f172a",
+          "glasses": true,
+          "expression": "wide_grin",
+          "action": "jump",
+          "overheadText": "+Rp 250 JT",
+          "overheadColor": "#4ade80"
+        },
+        {
+          "id": "friend",
+          "x": 1.35,
+          "z": -0.2,
+          "rotY": -0.6,
+          "shirtColor": "#f59e0b",
+          "pantsColor": "#334155",
+          "expression": "neutral",
+          "action": "walk"
+        }
+      ],
+      "props": [
+        { "id": "tl", "type": "traffic_light", "x": 1.75, "y": 0, "z": -1.1, "rotY": -0.3 },
+        { "id": "pile", "type": "coin_pile", "x": -1.35, "y": 0, "z": 0.8 },
+        { "id": "briefcase", "type": "briefcase", "x": 0.4, "y": 0, "z": 0.9 }
+      ]
+    },
+    {
+      "id": "friend-forgets",
+      "narration": "Pas lampu hijau, sahabatku lewat di depan muka, lalu bilang...",
+      "emotion": "sad",
+      "pauseAfterMs": 70,
+      "environment": "street",
+      "lighting": "sad_blue",
+      "particles": "rain",
+      "flashAtStart": true,
+      "camera": { "preset": "medium", "panX": 0.1 },
+      "hudBadge": { "label": "INGATAN", "value": "-45 ORANG", "accentColor": "#38BDF8" },
+      "sfx": [{ "file": "sfx/vanish.wav", "offsetMs": 1400, "volume": 0.55 }],
+      "characters": [
+        {
+          "id": "mc",
+          "x": -0.5,
+          "z": 0.5,
+          "rotY": 0.35,
+          "shirtColor": "#2563eb",
+          "pantsColor": "#0f172a",
+          "expression": "shock",
+          "action": "idle"
+        },
+        {
+          "id": "friend",
+          "x": 0.75,
+          "z": 0.25,
+          "rotY": -0.5,
+          "shirtColor": "#f59e0b",
+          "pantsColor": "#334155",
+          "expression": "neutral",
+          "action": "idle"
+        }
+      ],
+      "props": [
+        { "id": "lamp", "type": "street_lamp", "x": -1.7, "y": 0, "z": -0.8 }
+      ]
+    },
+    {
+      "id": "friend-line",
+      "narration": "Maaf mas, kita pernah kenal sebelumnya ya?",
+      "voiceCast": "jessica",
+      "emotion": "whisper",
+      "pauseAfterMs": 140,
+      "environment": "street",
+      "lighting": "sad_blue",
+      "particles": "rain",
+      "camera": { "preset": "close_face", "targetX": 0.65, "panX": 0.06 },
+      "characters": [
+        {
+          "id": "friend",
+          "x": 0.55,
+          "z": 0.25,
+          "rotY": -0.35,
+          "shirtColor": "#f59e0b",
+          "pantsColor": "#334155",
+          "expression": "neutral",
+          "action": "idle",
+          "overheadText": "SIAPA KAMU?",
+          "overheadColor": "#38BDF8"
+        }
+      ],
+      "props": [
+        { "id": "lamp", "type": "street_lamp", "x": -1.4, "y": 0, "z": -0.8 }
+      ]
+    },
+    {
+      "id": "mom-screams",
+      "narration": "Aku lari pulang bawa koper uang. Tapi waktu aku ketuk pintu, ibuku sendiri teriak...",
+      "voiceCast": "chris",
+      "emotion": "panic",
+      "pauseAfterMs": 70,
+      "environment": "street",
+      "lighting": "neon_red",
+      "particles": "rain",
+      "flashAtStart": true,
+      "camera": { "preset": "low_angle", "shake": 0.035 },
+      "hudBadge": { "label": "SALDO", "value": "Rp 450.000.000", "accentColor": "#FFE600" },
+      "sfx": [{ "file": "sfx/boom.wav", "offsetMs": 2200, "volume": 0.8 }],
+      "characters": [
+        {
+          "id": "mc",
+          "x": 0,
+          "z": 0.3,
+          "shirtColor": "#2563eb",
+          "pantsColor": "#0f172a",
+          "expression": "cry",
+          "action": "kneel"
+        }
+      ],
+      "props": [
+        { "id": "briefcase", "type": "briefcase", "x": 0.95, "y": 0, "z": 0.5 },
+        { "id": "lamp", "type": "street_lamp", "x": -1.5, "y": 0, "z": -0.6 }
+      ]
+    },
+    {
+      "id": "mom-yells",
+      "narration": "Tolong! Ada orang asing bawa koper di depan rumahku!",
+      "voiceCast": "lily",
+      "emotion": "angry",
+      "pauseAfterMs": 140,
+      "environment": "street",
+      "lighting": "neon_red",
+      "particles": "rain",
+      "camera": { "preset": "wide", "shake": 0.04 },
+      "characters": [
+        {
+          "id": "mc",
+          "x": 0,
+          "z": 0.4,
+          "shirtColor": "#2563eb",
+          "pantsColor": "#0f172a",
+          "expression": "cry",
+          "action": "kneel",
+          "overheadText": "ASING",
+          "overheadColor": "#ef4444"
+        }
+      ],
+      "props": [
+        { "id": "briefcase", "type": "briefcase", "x": 1.0, "y": 0, "z": 0.6 }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "Aku jadi miliarder paling kaya, tapi benar-benar sendirian. Kamu berani tunggu berapa detik? Komen dan subscribe!",
+      "voiceCast": "chris",
+      "emotion": "sad",
+      "pauseAfterMs": 180,
+      "environment": "void_room",
+      "lighting": "sad_blue",
+      "particles": "rain",
+      "camera": { "preset": "medium", "panX": 0.1 },
+      "sfx": [{ "file": "sfx/chime.wav", "offsetMs": 100, "volume": 0.5 }],
+      "characters": [
+        {
+          "id": "mc",
+          "x": 0,
+          "z": 0.2,
+          "shirtColor": "#2563eb",
+          "pantsColor": "#0f172a",
+          "expression": "cry",
+          "action": "idle"
+        }
+      ],
+      "props": [
+        { "id": "pile", "type": "coin_pile", "x": -1.2, "y": 0, "z": 0.3 },
+        { "id": "hourglass", "type": "hourglass", "x": 1.2, "y": 0, "z": 0.3, "spin": true }
+      ]
+    }
+  ]
+}
